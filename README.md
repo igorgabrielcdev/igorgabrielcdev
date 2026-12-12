@@ -1,3 +1,5 @@
+**Português** | [English](README.en.md) | [Español](README.es.md)
+
 # Olá, eu sou o Igor Gabriel 👋
 
 **Desenvolvedor Front-End React retomando a carreira em tecnologia, estudando IA aplicada e Cloud.**
